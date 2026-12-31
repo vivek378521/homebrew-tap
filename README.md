@@ -1,29 +1,15 @@
 # Agenting Homebrew tap
 
-Install [Agenting Hub](https://agenting.tech/hub) on macOS and open the desktop window.
+Install [Agenting Hub](https://agenting.tech/hub) directly into Applications on macOS with current Homebrew.
 
 ```sh
-brew install vivek378521/tap/agenting-hub
-agenting-hub
+brew install --cask vivek378521/tap/agenting-hub
 ```
 
-The formula uses Homebrew Python and uv to build an isolated environment from the tagged [source](https://github.com/vivek378521/agenting-hub) and its frozen dependency lockfile. The initial build needs access to PyPI. No separate pipx install is required.
+Open Agenting Hub in Finder or run `agenting-hub`. The cask installs the matching formula as a dependency. It builds the launcher locally using macOS tools and uses Homebrew Python and uv to install the [tagged source](https://github.com/vivek378521/agenting-hub) with its frozen lockfile. The initial build needs access to PyPI. No separate pipx installation is needed.
 
-## Optional Finder launcher
-
-```sh
-mkdir -p ~/Applications
-ln -s "$(brew --prefix agenting-hub)/Agenting Hub.app" ~/Applications/
-```
-
-The link points to the current Homebrew installation across upgrades. If a launcher already exists, check it before adding another one.
+For the terminal command without a Finder launcher, use `brew install --formula vivek378521/tap/agenting-hub` instead.
 
 ## Maintenance
 
-```sh
-brew update
-brew upgrade agenting-hub
-brew test agenting-hub
-```
-
-To uninstall, run `brew uninstall agenting-hub` and remove the optional Finder link if you created it. Your harness settings and local backups stay in place.
+Update with `brew update` followed by `brew upgrade`. To remove the launcher run `brew uninstall --cask vivek378521/tap/agenting-hub`. If you installed the formula separately, remove it with `brew uninstall --formula vivek378521/tap/agenting-hub`. Your local harness configurations and backups stay in place.
