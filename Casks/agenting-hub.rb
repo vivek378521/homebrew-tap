@@ -1,6 +1,6 @@
 cask "agenting-hub" do
-  version "0.2.1"
-  sha256 "e6dbb680b0ef81823e8edc5e9c6e07dfc8e4ec2756f962e882c160a725ced158"
+  version "0.3.0"
+  sha256 "cf5ef80de177107040f4628007594f13c71f35057046451afa79292ddba48f7f"
 
   url "https://github.com/vivek378521/agenting-hub/archive/refs/tags/v#{version}.tar.gz"
   name "Agenting Hub"

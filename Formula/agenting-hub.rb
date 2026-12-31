@@ -1,8 +1,8 @@
 class AgentingHub < Formula
   desc "Manage MCP servers, skills and plugins across AI coding tools on macOS"
   homepage "https://agenting.tech/hub"
-  url "https://github.com/vivek378521/agenting-hub/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "e6dbb680b0ef81823e8edc5e9c6e07dfc8e4ec2756f962e882c160a725ced158"
+  url "https://github.com/vivek378521/agenting-hub/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "cf5ef80de177107040f4628007594f13c71f35057046451afa79292ddba48f7f"
 
   depends_on "uv" => :build
   depends_on :macos
@@ -38,7 +38,7 @@ class AgentingHub < Formula
     assert_predicate bin/"agenting-hub", :executable?
     assert_predicate prefix/"Agenting Hub.app/Contents/Info.plist", :file?
     system libexec/"bin/python", "-I", "-c", <<~PYTHON
-      import agenting_hub.extensions, agenting_hub.probe, webview
+      import agenting_hub.usage, agenting_hub.extensions, agenting_hub.probe, webview
       from importlib.resources import files
       from importlib.metadata import version
       assert version("agenting-hub") == "#{version}"
