@@ -1,9 +1,9 @@
 cask "agenting-desk" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.44.0"
-  sha256 arm:   "2b8098f311600d548b9fa56ac759d90cfcbe9331b02a548efb0149e38f1cdf0d",
-         intel: "050bd9df317976048620022498859ad9dc30d96e4cfb1174751048a4ce0566a8"
+  version "1.45.0"
+  sha256 arm:   "fb63aee438492bc1fd2a997473f5093b09a589169e2521442411551a2a6bad8b",
+         intel: "6c80e2bb96be0a635929942193ec76a476af216e81fee9829f8aa08d827df26e"
 
   url "https://github.com/vivek378521/agenting-desk/releases/download/v#{version}/AgentingDesk-macOS-#{arch}.zip"
   name "Agenting Desk"
